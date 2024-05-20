@@ -1,1 +1,2 @@
-[requirements elicitation](35-requirements-elicitacion)
+- [Requirements Elicitation](35-requirements-elicitacion)
+- [Arquitectural Plan](35-arquitecture)
