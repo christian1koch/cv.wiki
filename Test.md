@@ -1,1 +1,0 @@
-- [35-requirements-elicitation](35-requirements-elicitation)
